@@ -1,0 +1,3 @@
+/Users/sujalkokane/Desktop/MediQueue/build/CMakeFiles/MediQueueUI.dir
+/Users/sujalkokane/Desktop/MediQueue/build/CMakeFiles/edit_cache.dir
+/Users/sujalkokane/Desktop/MediQueue/build/CMakeFiles/rebuild_cache.dir

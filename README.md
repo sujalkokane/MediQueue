@@ -47,6 +47,12 @@ The Qt UI provides a simple workflow for managing patients:
 - Remove action for deleting patient entries
 - Priority information to help understand urgency levels
 
+## Screenshots
+
+![MediQueue patient form and queue table](<Screenshot 2026-07-11 at 9.26.55 AM.png>)
+
+![MediQueue search and queue management view](<Screenshot 2026-07-11 at 9.27.07 AM.png>)
+
 ## How It Works
 
 MediQueue stores each patient with:
@@ -59,11 +65,30 @@ MediQueue stores each patient with:
 
 Patients are arranged using a priority queue. The most urgent case is served first. When two patients have the same urgency level, the one who arrived earlier is served first.
 
+The project separates logic from interface:
+
+- `patient_queue.h` and `patient_queue.cpp` contain the queue logic
+- `main.cpp` provides a console interface
+- `mediqueue_ui.cpp` provides a Qt graphical interface
+
 ## Requirements
 
 - C++ compiler with C++17 support
 - Qt 5 or Qt 6
 - Qt Creator, CMake, or qmake
+
+## Project Structure
+
+```text
+MediQueue/
+├── patient_queue.h    # Shared queue logic declarations
+├── patient_queue.cpp  # Shared queue logic implementation
+├── main.cpp           # Console interface
+├── mediqueue_ui.cpp   # Qt desktop interface
+├── CMakeLists.txt     # CMake build file for Qt UI
+├── MediQueue.pro      # qmake build file for Qt UI
+└── README.md
+```
 
 ## Build and Run
 
@@ -85,10 +110,10 @@ qmake
 make
 ```
 
-The original console logic can also be compiled directly:
+The console version can also be compiled directly:
 
 ```bash
-g++ main.cpp -std=c++17 -Wall -Wextra -pedantic -o mediqueue
+g++ main.cpp patient_queue.cpp -std=c++17 -Wall -Wextra -pedantic -o mediqueue
 ./mediqueue
 ```
 

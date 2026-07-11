@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_MediQueueUI_FILE /Users/sujalkokane/Desktop/MediQueue/build/MediQueueUI)
+set(__QT_DEPLOY_TARGET_MediQueueUI_TYPE EXECUTABLE)
