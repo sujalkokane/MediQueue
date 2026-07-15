@@ -136,8 +136,4 @@ Serve Patient -> Amit is served before Sam because both have fever, but Amit arr
 - Add separate waiting, served, and removed patient views
 - Export queue data as CSV
 - Add login support for hospital staff
-- Add unit tests for priority ordering
-
-## License
-
-This project is for learning and demonstration purposes.
+- Add unit tests for priority ordering.
